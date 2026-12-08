@@ -179,7 +179,7 @@ def main():
         st.error("Подготовьте данные, SQLite и модель по командам из README.md.")
         st.stop()
     st.caption(f"{MODEL_LABELS[metadata['selected_model']]} · "
-               f"{metadata['rows']} синтетических наблюдений · результат в т/га")
+               f"{metadata['rows']} записей · результат в т/га")
     page = st.radio("Раздел", ["Прогноз", "История", "Качество модели", "Данные"],
                     horizontal=True, label_visibility="collapsed")
     if page == "Прогноз":
