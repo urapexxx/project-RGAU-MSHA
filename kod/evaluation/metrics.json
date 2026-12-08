@@ -1,0 +1,80 @@
+{
+  "selected_model": "RandomForestRegressor",
+  "selection_metric": "5-fold training CV mean MAE",
+  "sklearn_version": "1.9.1",
+  "rows": 350,
+  "seed": 42,
+  "train_rows": 280,
+  "test_rows": 70,
+  "holdout": {
+    "LinearRegression": {
+      "MAE": 0.5751299059953593,
+      "RMSE": 0.7078795321563268,
+      "R2": 0.10651216697603116
+    },
+    "RandomForestRegressor": {
+      "MAE": 0.3492283197080695,
+      "RMSE": 0.4644980655815397,
+      "R2": 0.615286211641093
+    }
+  },
+  "cv_mean": {
+    "LinearRegression": {
+      "MAE": 0.6003550264911754,
+      "RMSE": 0.7433357909746443,
+      "R2": 0.06736529048954927
+    },
+    "RandomForestRegressor": {
+      "MAE": 0.3861661959584731,
+      "RMSE": 0.4876163772504527,
+      "R2": 0.5997729303478008
+    }
+  },
+  "cv_std": {
+    "LinearRegression": {
+      "MAE": 0.05883705344485205,
+      "RMSE": 0.0591760671628241,
+      "R2": 0.12052242766393341
+    },
+    "RandomForestRegressor": {
+      "MAE": 0.03878379177533225,
+      "RMSE": 0.036494234641246924,
+      "R2": 0.039116966576962564
+    }
+  },
+  "yearly_mean": {
+    "LinearRegression": {
+      "MAE": 0.5770723483734093,
+      "RMSE": 0.6884121859611361,
+      "R2": 0.06292968455945751
+    },
+    "RandomForestRegressor": {
+      "MAE": 0.3674884021137458,
+      "RMSE": 0.4566176521153499,
+      "R2": 0.5830118017762873
+    }
+  },
+  "yearly_test_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "features": [
+    "avg_temp_c",
+    "precipitation_mm",
+    "sunshine_hours",
+    "humidity_pct",
+    "soil_moisture_pct",
+    "nitrogen_kg_ha",
+    "phosphorus_kg_ha",
+    "potassium_kg_ha",
+    "soil_ph",
+    "organic_matter_pct"
+  ],
+  "target": "yield_t_ha",
+  "unit": "т/га"
+}

@@ -1,0 +1,11 @@
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+kod/database/*.db
+kod/database/*.db-*
+kod/evaluation/actual_vs_predicted.png
+kod/evaluation/yearly_mae.png
