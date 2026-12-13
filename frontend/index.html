@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#2859df" />
+    <title>Осмотр картофеля</title>
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/vendor/leaflet.css" />
+    <link rel="stylesheet" href="/assets/vendor/MarkerCluster.css" />
+    <link rel="stylesheet" href="/assets/style.css?v=map-workspace-2" />
+  </head>
+  <body>
+    <div id="potato-flow-prototype" aria-label="Осмотр картофеля">
+      <div class="ps-window" data-layout="desktop">
+        <header class="ps-header">
+          <a class="ps-brand" href="#" data-action="home"
+            ><span class="ps-mark"
+              ><i data-lucide="scan-line" aria-hidden="true"></i></span
+            ><span>Осмотр картофеля</span></a
+          >
+          <nav class="ps-nav" aria-label="Основные разделы">
+            <button data-nav="capture">
+              <i data-lucide="camera" aria-hidden="true"></i><span>Осмотр</span>
+            </button>
+            <button data-nav="map">
+              <i data-lucide="map" aria-hidden="true"></i><span>Карта</span>
+            </button>
+            <button data-nav="journal">
+              <i data-lucide="notebook" aria-hidden="true"></i
+              ><span>Журнал</span>
+            </button>
+            <button data-nav="metrics">
+              <i data-lucide="chart-no-axes-combined" aria-hidden="true"></i
+              ><span>Модель</span>
+            </button>
+          </nav>
+          <button
+            class="ps-icon ps-more"
+            aria-label="Дополнительно"
+            aria-expanded="false"
+            data-action="menu"
+          >
+            <i data-lucide="ellipsis" aria-hidden="true"></i>
+          </button>
+          <div class="ps-menu" hidden>
+            <button data-action="about">
+              <i data-lucide="info" aria-hidden="true"></i>О проекте
+            </button>
+          </div>
+        </header>
+        <main class="ps-main" aria-live="polite"></main>
+      </div>
+    </div>
+    <input
+      id="camera-file"
+      type="file"
+      accept="image/jpeg,image/png,image/webp"
+      capture="environment"
+      hidden
+    /><input
+      id="gallery-file"
+      type="file"
+      accept="image/jpeg,image/png,image/webp"
+      hidden
+    />
+    <script src="/assets/vendor/lucide.min.js"></script>
+    <script src="/assets/vendor/leaflet.js"></script>
+    <script src="/assets/vendor/leaflet.markercluster.js"></script>
+    <script type="module" src="/assets/app.js?v=streamlit-metrics-1"></script>
+  </body>
+</html>

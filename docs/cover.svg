@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b2c"/><stop offset="1" stop-color="#172e42"/></linearGradient>
+  <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#5687ff"/><stop offset="1" stop-color="#50d9c6"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#99bad4" stroke-opacity=".055"/></pattern>
+</defs>
+<rect width="1200" height="380" rx="24" fill="url(#bg)"/><rect width="1200" height="380" rx="24" fill="url(#grid)"/>
+<rect x="55" y="53" width="8" height="26" rx="4" fill="#56d4c3"/>
+<text x="78" y="73" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" letter-spacing="3" fill="#a9bdd3">ПОЛЕВОЙ ЖУРНАЛ</text>
+<text x="53" y="158" font-family="DejaVu Sans,Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-2" fill="#f1f5fb">Осмотр картофеля</text>
+<text x="57" y="205" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#a9bdd3">От фотографии листа до точки на карте</text>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-size="18">
+ <rect x="56" y="261" width="158" height="54" rx="14" fill="#2a4b86"/>
+ <text x="78" y="294" fill="#eff5ff">01  Фото</text>
+ <path d="M230 288h28m-7-7 7 7-7 7" fill="none" stroke="#708ba7" stroke-width="2"/>
+ <rect x="274" y="261" width="197" height="54" rx="14" fill="#223a50"/>
+ <text x="296" y="294" fill="#d5e6f3">02  Геометка</text>
+ <path d="M487 288h28m-7-7 7 7-7 7" fill="none" stroke="#708ba7" stroke-width="2"/>
+ <rect x="531" y="261" width="190" height="54" rx="14" fill="#223a50"/>
+ <text x="552" y="294" fill="#d5e6f3">03  Сохранить</text>
+</g>
+<g transform="translate(925 187)">
+ <circle r="108" fill="#5b91cc" fill-opacity=".06" stroke="#5d87ad" stroke-opacity=".22"/>
+ <circle r="81" fill="none" stroke="#7ba3c4" stroke-opacity=".12"/>
+ <path d="M-48 38C-82-32-14-86 66-70 75 13 34 71-35 45" fill="#50d9c6" fill-opacity=".08" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+ <path d="M-65 70 42-43M-22 25l-26-42M3-2l34 5M21-22l-4-25" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+ <circle cx="68" cy="71" r="24" fill="#2a59c9" stroke="#81a9ff" stroke-width="2"/>
+ <path d="m58 71 7 7 13-15" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

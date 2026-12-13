@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 10 4 0 8" fill="none" stroke="#769ac0" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="320" rx="20" fill="#101c2c"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="40" y="45" font-size="15" letter-spacing="3" fill="#8ba8c8">КАК ПОЯВЛЯЕТСЯ ОТВЕТ</text>
+<g fill="#182c43" stroke="#314e6c"><rect x="40" y="82" width="190" height="96" rx="14"/><rect x="272" y="82" width="190" height="96" rx="14"/><rect x="504" y="82" width="190" height="96" rx="14"/><rect x="736" y="82" width="190" height="96" rx="14"/><rect x="968" y="82" width="190" height="96" rx="14" fill="#183a3e" stroke="#32766d"/></g>
+<g font-size="19" text-anchor="middle" fill="#eff5ff"><text x="135" y="120">Подготовка</text><text x="135" y="147">снимка</text><text x="367" y="120">MobileNetV2</text><text x="367" y="147" fill="#91adcd" font-size="14">признаки изображения</text><text x="599" y="120">Проверка</text><text x="599" y="147">листа</text><text x="831" y="120">Классификатор</text><text x="831" y="147" fill="#91adcd" font-size="14">оценки трёх классов</text><text x="1063" y="120">Предварительный</text><text x="1063" y="147">ответ</text></g>
+<g stroke="#769ac0" stroke-width="2" marker-end="url(#arrow)"><path d="M239 130h25"/><path d="M471 130h25"/><path d="M703 130h25"/><path d="M935 130h25"/></g>
+<path d="M599 183v36h464v-36" fill="none" stroke="#3d647c" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="40" y="242" width="1118" height="43" rx="10" fill="#182a3c"/>
+<text x="62" y="269" font-size="16" fill="#b9cddd">Неподходящий кадр или недостаточная оценка → ручная проверка. Осмотр можно сохранить в журнал.</text>
+</g></svg>

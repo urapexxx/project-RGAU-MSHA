@@ -1,0 +1,249 @@
+{
+  "test": {
+    "PlantDoc": {
+      "test_leaf": 16,
+      "test_other": 47,
+      "true_counts": {
+        "early": 8,
+        "late": 8
+      },
+      "accuracy": 0.5625,
+      "macro_f1": 0.5465587044534412,
+      "baseline_accuracy": 0.5,
+      "previous_accuracy": 0.5625,
+      "displayed": 2,
+      "displayed_correct": 1,
+      "labels": [
+        "early",
+        "healthy",
+        "late"
+      ],
+      "confusion": [
+        [
+          3,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          6
+        ]
+      ],
+      "gate_matrix": [
+        [
+          44,
+          3
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "old_gate_matrix": [
+        [
+          47,
+          0
+        ],
+        [
+          16,
+          0
+        ]
+      ]
+    },
+    "PlantVillage": {
+      "test_leaf": 408,
+      "test_other": 113,
+      "true_counts": {
+        "early": 164,
+        "late": 212,
+        "healthy": 32
+      },
+      "accuracy": 0.9852941176470589,
+      "macro_f1": 0.9763704893170971,
+      "baseline_accuracy": 0.9656862745098039,
+      "previous_accuracy": 0.9828431372549019,
+      "displayed": 343,
+      "displayed_correct": 343,
+      "labels": [
+        "early",
+        "healthy",
+        "late"
+      ],
+      "confusion": [
+        [
+          163,
+          0,
+          1
+        ],
+        [
+          0,
+          30,
+          2
+        ],
+        [
+          2,
+          1,
+          209
+        ]
+      ],
+      "gate_matrix": [
+        [
+          111,
+          2
+        ],
+        [
+          17,
+          391
+        ]
+      ],
+      "old_gate_matrix": [
+        [
+          111,
+          2
+        ],
+        [
+          80,
+          328
+        ]
+      ]
+    },
+    "IrishPotato": {
+      "test_leaf": 165,
+      "test_other": 0,
+      "true_counts": {
+        "early": 43,
+        "healthy": 96,
+        "late": 26
+      },
+      "accuracy": 0.9696969696969697,
+      "macro_f1": 0.9500892697521631,
+      "baseline_accuracy": 0.15151515151515152,
+      "previous_accuracy": 0.44242424242424244,
+      "displayed": 145,
+      "displayed_correct": 144,
+      "labels": [
+        "early",
+        "healthy",
+        "late"
+      ],
+      "confusion": [
+        [
+          41,
+          0,
+          2
+        ],
+        [
+          0,
+          96,
+          0
+        ],
+        [
+          2,
+          1,
+          23
+        ]
+      ],
+      "gate_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          161
+        ]
+      ],
+      "old_gate_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          165,
+          0
+        ]
+      ]
+    },
+    "AgML": {
+      "test_leaf": 103,
+      "test_other": 0,
+      "true_counts": {
+        "healthy": 52,
+        "late": 51
+      },
+      "accuracy": 0.46601941747572817,
+      "macro_f1": 0.36533486634090256,
+      "baseline_accuracy": 0.4854368932038835,
+      "previous_accuracy": 0.2815533980582524,
+      "displayed": 5,
+      "displayed_correct": 2,
+      "labels": [
+        "early",
+        "healthy",
+        "late"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          23,
+          15,
+          14
+        ],
+        [
+          14,
+          4,
+          33
+        ]
+      ],
+      "gate_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          92,
+          11
+        ]
+      ],
+      "old_gate_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          103,
+          0
+        ]
+      ]
+    }
+  },
+  "skipped": {
+    "duplicate": 58
+  },
+  "train": {
+    "PlantDoc:outside": 472,
+    "PlantDoc:early": 106,
+    "PlantDoc:late": 95,
+    "PlantVillage:outside": 487,
+    "PlantVillage:early": 836,
+    "PlantVillage:late": 788,
+    "PlantVillage:healthy": 120,
+    "IrishPotato:early": 203,
+    "IrishPotato:healthy": 287,
+    "IrishPotato:late": 127
+  },
+  "thresholds": {
+    "photo": 0.72,
+    "class": 0.9
+  }
+}
